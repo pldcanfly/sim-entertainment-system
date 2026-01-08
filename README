@@ -1,0 +1,14 @@
+# Sim Entertainment System
+
+A server/client app to create a fake car-entertainment-system for simracing.
+
+Server:
+- Runs on the Main PC and passes through actions and information from the client
+- Integrates with Tidal for Playlists
+- Radio?
+
+Client:
+- Runs on a tablet in a browser, and allows to control certain things on the pc.
+- Multiple Modes: 
+-- Audio and Entertainment as main display
+-- Racing with a Simhub-Dashboard iframed and Audio minimized
